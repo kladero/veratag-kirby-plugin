@@ -1,0 +1,26 @@
+.veratag-extension-setup-section__checks {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.veratag-extension-setup-section__check {
+  display: grid;
+  gap: 4px;
+}
+
+.veratag-extension-setup-section__check-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.veratag-extension-setup-section__check-label {
+  color: var(--veratag-color-text-heading);
+  font-size: var(--veratag-font-size-text-md);
+  line-height: var(--veratag-line-height-text-md);
+  font-weight: 600;
+}

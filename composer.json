@@ -1,0 +1,48 @@
+{
+  "name": "kladero/veratag-kirby-plugin",
+  "description": "vera[tag] for Kirby: synchronizes verified AI content disclosures and serves language-aware transparency notices to site visitors.",
+  "type": "kirby-plugin",
+  "license": "GPL-2.0-or-later",
+  "keywords": [
+    "kirby",
+    "kirby-plugin",
+    "veratag",
+    "kladero",
+    "disclosure",
+    "transparency",
+    "content-labeling",
+    "ai-disclosure"
+  ],
+  "homepage": "https://vera-tag.com",
+  "authors": [
+    {
+      "name": "Kladero GmbH",
+      "homepage": "https://kladero.com",
+      "role": "Developer"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/kladero/veratag-kirby-plugin/issues",
+    "source": "https://github.com/kladero/veratag-kirby-plugin"
+  },
+  "require": {
+    "php": ">=8.4.0 <8.5.0",
+    "ext-json": "*",
+    "ext-curl": "*",
+    "ext-pdo": "*",
+    "ext-pdo_sqlite": "*",
+    "getkirby/cms": "5.6.2",
+    "getkirby/composer-installer": "^1.2"
+  },
+  "autoload": {
+    "psr-4": {
+      "VeraTag\\Kirby\\": "src/php/"
+    }
+  },
+  "extra": {
+    "installer-name": "veratag",
+    "kirby": {
+      "compatible": "5.6.2"
+    }
+  }
+}
